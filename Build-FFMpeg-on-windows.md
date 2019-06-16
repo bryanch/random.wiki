@@ -26,3 +26,16 @@ build, as said in [the official instructions](https://www.ffmpeg.org/platform.ht
 ```
 make -r 
 ```
+
+# Build with GPU acceleration support
+Reference [the official instructions](https://developer.nvidia.com/ffmpeg)
+1. Download the [CUDA toolkit](https://developer.nvidia.com/cuda-toolkit)
+2. configure including CUDA headers
+```
+./configure --enable-cuda --enable-cuvid --enable-nvenc --enable-nonfree --enable-libnpp 
+--extra-cflags=-I/usr/local/cuda/include --extra-ldflags=-L/usr/local/cuda/lib64
+``` 
+3. make
+```
+make -j 10
+```
