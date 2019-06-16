@@ -1,11 +1,17 @@
 [Reference](https://www.ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows)
+[Reference 2](https://trac.ffmpeg.org/wiki/CompilationGuide/WinRT)
 # Prerequisites
 * Setup MSYS2 environment (refer to this [wiki](Setup-MSYS2-env))
 
-# clone the source
+# Clone the source
 ```
 git clone git://source.ffmpeg.org/ffmpeg
 ```
+
+alternative options
+* mirror on github: `https://github.com/FFmpeg/FFmpeg.git`
+* Microsoft interop project at https://github.com/microsoft/FFmpegInterop
+  `git clone --recursive git://github.com/microsoft/FFmpegInterop.git`
 
 # Install packages
 ```
