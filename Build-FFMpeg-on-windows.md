@@ -1,5 +1,7 @@
-[Reference](https://www.ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows)
-[Reference 2](https://trac.ffmpeg.org/wiki/CompilationGuide/WinRT)
+# References
+* [dev documentation](https://www.ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows)
+* [compilation](https://trac.ffmpeg.org/wiki/CompilationGuide/WinRT#Windows10x64)
+
 # Prerequisites
 * Setup MSYS2 environment (refer to this [wiki](Setup-MSYS2-env))
 
