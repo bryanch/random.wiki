@@ -16,7 +16,7 @@ pacman -S make pkg-config diffutils
 pacman -S mingw-w64-x86_64-nasm mingw-w64-x86_64-gcc mingw-w64-x86_64-SDL2
 ```
 
-# Build
+# Build using MINGW-W64
 configure, this step may take quite some minutes
 ```
 ./configure
@@ -25,6 +25,12 @@ configure, this step may take quite some minutes
 build, as said in [the official instructions](https://www.ffmpeg.org/platform.html#Native-Windows-compilation-using-MinGW-or-MinGW_002dw64), use make -r to speed up the time for re-building
 ```
 make -r 
+```
+
+# Build using MSVC
+Refer to the [the official instructions](https://www.ffmpeg.org/platform.html#Native-Windows-compilation-using-MinGW-or-MinGW_002dw64), the `configure` step needs an extra parameter
+```
+./configure --toolchain=msvc
 ```
 
 # Build with GPU acceleration support
