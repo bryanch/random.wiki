@@ -13,7 +13,9 @@ git clone git://source.ffmpeg.org/ffmpeg
 Alternative options
 * mirror on github: `https://github.com/FFmpeg/FFmpeg.git`
 * Microsoft interop project at https://github.com/microsoft/FFmpegInterop
-  ```git clone --recursive git://github.com/microsoft/FFmpegInterop.git```
+```
+git clone --recursive git://github.com/microsoft/FFmpegInterop.git
+```
 
 # Install packages
 ```
