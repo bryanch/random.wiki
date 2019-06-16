@@ -1,6 +1,11 @@
 [Reference](https://www.ffmpeg.org/platform.html#Microsoft-Visual-C_002b_002b-or-Intel-C_002b_002b-Compiler-for-Windows)
 # Prerequisites
-* Setup MSYS2 environment (refer to this [wiki](Setup-MSYS2-env)
+* Setup MSYS2 environment (refer to this [wiki](Setup-MSYS2-env))
+
+# clone the source
+```
+git clone git://source.ffmpeg.org/ffmpeg
+```
 
 # Install packages
 ```
@@ -11,3 +16,11 @@ pacman -S make pkg-config diffutils
 pacman -S mingw-w64-x86_64-nasm mingw-w64-x86_64-gcc mingw-w64-x86_64-SDL2
 ```
 
+# Build
+```
+// configure, this step may take quite some minutes
+./configure
+
+// make (as said in [the official instruction](https://www.ffmpeg.org/platform.html#Native-Windows-compilation-using-MinGW-or-MinGW_002dw64), use make -r to speed up the time for re-building
+make -r 
+```
