@@ -17,10 +17,12 @@ pacman -S mingw-w64-x86_64-nasm mingw-w64-x86_64-gcc mingw-w64-x86_64-SDL2
 ```
 
 # Build
+## configure, this step may take quite some minutes
 ```
-// configure, this step may take quite some minutes
 ./configure
+```
 
-// build, as said in [the official instructions](https://www.ffmpeg.org/platform.html#Native-Windows-compilation-using-MinGW-or-MinGW_002dw64), use make -r to speed up the time for re-building
+## build, as said in [the official instructions](https://www.ffmpeg.org/platform.html#Native-Windows-compilation-using-MinGW-or-MinGW_002dw64), use make -r to speed up the time for re-building
+```
 make -r 
 ```
