@@ -45,13 +45,23 @@ Refer to the [the official instructions](https://www.ffmpeg.org/platform.html#Na
 
 # Build with GPU acceleration support
 Reference [the official instructions](https://developer.nvidia.com/ffmpeg)
-1. Download the [CUDA toolkit](https://developer.nvidia.com/cuda-toolkit)
-2. configure including CUDA headers
+1. Download and install the [CUDA toolkit](https://developer.nvidia.com/cuda-toolkit)
+2. Install Microsoft Visual Studio VC tools
+3. Open a VC Command Prompt (e.g. "x64 Native Tools Command Prompt for VS 2019")
+4. Open MSYS shell by executing the msys_shell.bat
+5. Clone and enable ffnvcodec header
 ```
-./configure --enable-cuda --enable-cuvid --enable-nvenc --enable-nonfree --enable-libnpp 
---extra-cflags=-I/usr/local/cuda/include --extra-ldflags=-L/usr/local/cuda/lib64
+git clone https://git.videolan.org/git/ffmpeg/nv-codec-headers.git
+cd nv-codec-headers
+make
+make install
+```
+6 configure including CUDA headers
+```
+cd ~/ffmpeg
+./configure --toolchain=msvc --arch=x64 --enable-cuda --enable-cuvid --enable-nvenc --enable-nonfree --enable-libnpp 
 ``` 
-3. make
+7. make
 ```
 make -j 10
 ```
