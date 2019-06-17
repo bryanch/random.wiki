@@ -65,7 +65,7 @@ Reference [the official instructions](https://developer.nvidia.com/ffmpeg)
 6. configure including CUDA headers
    ```
    cd ~/ffmpeg
-   ./configure --toolchain=msvc --arch=x64 --enable-cuda --enable-cuvid --enable-nvenc --enable-nonfree --enable-libnpp 
+   ./configure --toolchain=msvc --arch=x86_64 --enable-cuda --enable-cuvid --enable-nvenc --enable-nonfree --enable-libnpp 
    ``` 
 7. make
    ```
