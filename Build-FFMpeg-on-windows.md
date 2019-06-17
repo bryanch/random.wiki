@@ -54,12 +54,12 @@ set LIB=%LIB%;%CUDA_PATH%\lib\x64
 ```
 4. Open MSYS shell by executing the msys_shell.bat
 5. Clone and enable ffnvcodec header
-```
-git clone https://git.videolan.org/git/ffmpeg/nv-codec-headers.git
-cd nv-codec-headers
-make
-make install
-```
+   ```
+   git clone https://git.videolan.org/git/ffmpeg/nv-codec-headers.git
+   cd nv-codec-headers
+   make
+   make install PREFIX=/usr
+   ```
 6. configure including CUDA headers
 ```
 cd ~/ffmpeg
