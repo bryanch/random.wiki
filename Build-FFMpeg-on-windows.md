@@ -47,7 +47,11 @@ Refer to the [the official instructions](https://www.ffmpeg.org/platform.html#Na
 Reference [the official instructions](https://developer.nvidia.com/ffmpeg)
 1. Download and install the [CUDA toolkit](https://developer.nvidia.com/cuda-toolkit)
 2. Install Microsoft Visual Studio VC tools
-3. Open a VC Command Prompt (e.g. "x64 Native Tools Command Prompt for VS 2019")
+3. Open a VC Command Prompt (e.g. "x64 Native Tools Command Prompt for VS 2019"), add two paths
+```
+set INCLUDE=%INCLUDE%;%CUDA_PATH%\include
+set LIB=%LIB%;%CUDA_PATH%\lib\x64
+```
 4. Open MSYS shell by executing the msys_shell.bat
 5. Clone and enable ffnvcodec header
 ```
@@ -56,7 +60,7 @@ cd nv-codec-headers
 make
 make install
 ```
-6 configure including CUDA headers
+6. configure including CUDA headers
 ```
 cd ~/ffmpeg
 ./configure --toolchain=msvc --arch=x64 --enable-cuda --enable-cuvid --enable-nvenc --enable-nonfree --enable-libnpp 
